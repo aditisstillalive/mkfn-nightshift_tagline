@@ -4,10 +4,11 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
-// Pass 2: criteria 1-2 in the first sentence (who, what, where, "every" as the
-// checkable claim); criterion 3 as a quotable contrast in the second.
+// Pass 3: criteria 1-2 in the first sentence; "settled" scopes the claim to what
+// a chain can verify (review: "every" over-claimed and clashed with corrections).
+// Criterion 3 stays as the quotable contrast in the second sentence.
 const TAGLINE =
-  "Nightshift counts every x402 agent payment on-chain. Corrections published, never buried.";
+  "Nightshift counts settled x402 agent payments on-chain. Corrections published, never buried.";
 
 const OUT = process.env.ENTRY_OUT ?? "/output/entry.txt";
 

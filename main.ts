@@ -4,8 +4,10 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
+// Pass 2: criteria 1-2 in the first sentence (who, what, where, "every" as the
+// checkable claim); criterion 3 as a quotable contrast in the second.
 const TAGLINE =
-  "Nightshift counts every x402 agent payment on-chain, and publishes its own corrections.";
+  "Nightshift counts every x402 agent payment on-chain. Corrections published, never buried.";
 
 const OUT = process.env.ENTRY_OUT ?? "/output/entry.txt";
 
